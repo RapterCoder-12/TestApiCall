@@ -1,0 +1,15 @@
+{
+  "name": "apicall",
+  "version": "1.0.0",
+  "description": "Ushbu loyiha iCorp test API bilan HTTP-kommunikatsiya va ma'lumotlar bilan ishlash ko‘nikmalarini namoyish etish uchun yozilgan.  \\r Skript bitta serverga POST va GET so‘rov yuboradi, webhook orqali kelgan ma’lumotni qabul qiladi, ikkita kodni birlashtiradi va yakuniy xabarni chiqaradi.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Otabek",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^4.17.1"
+  }
+}
